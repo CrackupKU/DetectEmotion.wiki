@@ -13,6 +13,11 @@ The model has high accuracy and can achieve the task of classifying emotion from
  * sad
  * surprise
 
+<img src="https://github.com/CrackupKU/DetectEmotion/blob/main/visualize/Neutral_Output.jpg" width="800" height="550" />
+
+  
+
+
 The reason we did not try to implement our model is that the task of detecting and classifying needs a huge amount of data. 
 WIDER FACE and AffectNet datasets each contain more than 300k of data, and to access this data we need specific requests. 
 
