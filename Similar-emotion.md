@@ -9,3 +9,7 @@ Next, we run the model on the benchmark and plot on the confusion matrix.
 
 The results show high accuracy on the main class such as happy sad anger neutral while sub-class like contempt, disgust, surprise, fear have less accuracy.
 
+We also made circle interface for showing nearest emotion among all of the emotions.
+<img src="https://github.com/CrackupKU/DetectEmotion/blob/main/visualize/circle_inteface.png" width="400" height="450" />
+
+
